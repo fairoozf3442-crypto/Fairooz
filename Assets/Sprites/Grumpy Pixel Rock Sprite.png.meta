@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: f343f486994bf4e1c9dd4ca61aaf88a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6069433374913234357
+    second: Grumpy Pixel Rock Sprite_0
+  - first:
+      213: -7821553052797468749
+    second: Grumpy Pixel Rock Sprite_1
+  - first:
+      213: 6125944621561834979
+    second: Grumpy Pixel Rock Sprite_2
+  - first:
+      213: 8682174835444406148
+    second: Grumpy Pixel Rock Sprite_3
+  - first:
+      213: 954668428944619680
+    second: Grumpy Pixel Rock Sprite_4
+  - first:
+      213: 6254860009071596743
+    second: Grumpy Pixel Rock Sprite_5
+  - first:
+      213: 2586847060461121325
+    second: Grumpy Pixel Rock Sprite_6
+  - first:
+      213: 4887802598364397532
+    second: Grumpy Pixel Rock Sprite_7
+  - first:
+      213: 956617881440946914
+    second: Grumpy Pixel Rock Sprite_8
+  - first:
+      213: -4674859693017054562
+    second: Grumpy Pixel Rock Sprite_9
+  - first:
+      213: -7910061648152759455
+    second: Grumpy Pixel Rock Sprite_10
+  - first:
+      213: 3580411752653813186
+    second: Grumpy Pixel Rock Sprite_11
+  - first:
+      213: 4658115721554443079
+    second: Grumpy Pixel Rock Sprite_12
+  - first:
+      213: -6020048227595259130
+    second: Grumpy Pixel Rock Sprite_13
+  - first:
+      213: -3479303974551740545
+    second: Grumpy Pixel Rock Sprite_14
+  - first:
+      213: -2223587970902132374
+    second: Grumpy Pixel Rock Sprite_15
+  - first:
+      213: 7020778682659480868
+    second: Grumpy Pixel Rock Sprite_16
+  - first:
+      213: -8123441985346324815
+    second: Grumpy Pixel Rock Sprite_17
+  - first:
+      213: -6608445948838660988
+    second: Grumpy Pixel Rock Sprite_18
+  - first:
+      213: -4870317496978284388
+    second: Grumpy Pixel Rock Sprite_19
+  - first:
+      213: 6112319142718144517
+    second: Grumpy Pixel Rock Sprite_20
+  - first:
+      213: -2575913664743831977
+    second: Grumpy Pixel Rock Sprite_21
+  - first:
+      213: 4347576628792515343
+    second: Grumpy Pixel Rock Sprite_22
+  - first:
+      213: 7508795745075906107
+    second: Grumpy Pixel Rock Sprite_23
+  - first:
+      213: -6888928724053338432
+    second: Grumpy Pixel Rock Sprite_24
+  - first:
+      213: 3821576631008042649
+    second: Grumpy Pixel Rock Sprite_25
+  - first:
+      213: -897061771743089009
+    second: Grumpy Pixel Rock Sprite_26
+  - first:
+      213: 5703784590582417545
+    second: Grumpy Pixel Rock Sprite_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1250
+        height: 1105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b58a9b4f75fa3450800000000000000
+      internalID: 6069433374913234357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 1005
+        width: 90
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf722850f2447390800000000000000
+      internalID: -7821553052797468749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 599
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed68e93d2ab30550800000000000000
+      internalID: 6125944621561834979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 516
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487df7043084d7870800000000000000
+      internalID: 8682174835444406148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 454
+        width: 46
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a83689c0e9af3d00800000000000000
+      internalID: 954668428944619680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 460
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c45280e90abdc650800000000000000
+      internalID: 6254860009071596743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 458
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f6c0f12b356e320800000000000000
+      internalID: 2586847060461121325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 456
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfbdb70196f4d340800000000000000
+      internalID: 4887802598364397532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 452
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea031115e6964d00800000000000000
+      internalID: 956617881440946914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e924deea0ef8f1fb0800000000000000
+      internalID: -4674859693017054562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 353
+        width: 33
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163f96e17d0d93290800000000000000
+      internalID: -7910061648152759455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 390
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5709ae48d20b130800000000000000
+      internalID: 3580411752653813186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 395
+        width: 56
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b3ae9a193f4a040800000000000000
+      internalID: 4658115721554443079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 321
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f677580e747ca0800000000000000
+      internalID: -6020048227595259130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 328
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f1d33287707bfc0800000000000000
+      internalID: -3479303974551740545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 311
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69fb83858a3421e0800000000000000
+      internalID: -2223587970902132374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 82
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425ad82a301de6160800000000000000
+      internalID: 7020778682659480868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 87
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b630fddd8cb34f80800000000000000
+      internalID: -8123441985346324815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 83
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4843a1e2c651a44a0800000000000000
+      internalID: -6608445948838660988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 93
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c906d316a08296cb0800000000000000
+      internalID: -4870317496978284388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 47
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500098730e153d450800000000000000
+      internalID: 6112319142718144517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7568ed07b24804cd0800000000000000
+      internalID: -2575913664743831977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 63
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd7f0d8e1b55c30800000000000000
+      internalID: 4347576628792515343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 47
+        width: 106
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36c63462f9943860800000000000000
+      internalID: 7508795745075906107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 47
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6d0d713db9560a0800000000000000
+      internalID: -6888928724053338432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 49
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e1b25c2b7f80530800000000000000
+      internalID: 3821576631008042649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 47
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eaba9421ffc83f0800000000000000
+      internalID: -897061771743089009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grumpy Pixel Rock Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 31
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988030d7dd9e72f40800000000000000
+      internalID: 5703784590582417545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Grumpy Pixel Rock Sprite_0: 6069433374913234357
+      Grumpy Pixel Rock Sprite_1: -7821553052797468749
+      Grumpy Pixel Rock Sprite_10: -7910061648152759455
+      Grumpy Pixel Rock Sprite_11: 3580411752653813186
+      Grumpy Pixel Rock Sprite_12: 4658115721554443079
+      Grumpy Pixel Rock Sprite_13: -6020048227595259130
+      Grumpy Pixel Rock Sprite_14: -3479303974551740545
+      Grumpy Pixel Rock Sprite_15: -2223587970902132374
+      Grumpy Pixel Rock Sprite_16: 7020778682659480868
+      Grumpy Pixel Rock Sprite_17: -8123441985346324815
+      Grumpy Pixel Rock Sprite_18: -6608445948838660988
+      Grumpy Pixel Rock Sprite_19: -4870317496978284388
+      Grumpy Pixel Rock Sprite_2: 6125944621561834979
+      Grumpy Pixel Rock Sprite_20: 6112319142718144517
+      Grumpy Pixel Rock Sprite_21: -2575913664743831977
+      Grumpy Pixel Rock Sprite_22: 4347576628792515343
+      Grumpy Pixel Rock Sprite_23: 7508795745075906107
+      Grumpy Pixel Rock Sprite_24: -6888928724053338432
+      Grumpy Pixel Rock Sprite_25: 3821576631008042649
+      Grumpy Pixel Rock Sprite_26: -897061771743089009
+      Grumpy Pixel Rock Sprite_27: 5703784590582417545
+      Grumpy Pixel Rock Sprite_3: 8682174835444406148
+      Grumpy Pixel Rock Sprite_4: 954668428944619680
+      Grumpy Pixel Rock Sprite_5: 6254860009071596743
+      Grumpy Pixel Rock Sprite_6: 2586847060461121325
+      Grumpy Pixel Rock Sprite_7: 4887802598364397532
+      Grumpy Pixel Rock Sprite_8: 956617881440946914
+      Grumpy Pixel Rock Sprite_9: -4674859693017054562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

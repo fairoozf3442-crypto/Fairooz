@@ -31,6 +31,8 @@ public class PlayerScript : MonoBehaviour
     
     //My Sound Effects
     public AudioClip JumpSFX;
+
+    public int playerNum;
     
     void Start()
     {
@@ -58,6 +60,28 @@ public class PlayerScript : MonoBehaviour
         //By default, I move like I moved last frame
         Vector2 vel = RB.linearVelocity;
 
+        if(playerNum == 2)
+        {
+            if (Keyboard.current.dKey.isPressed)
+            { 
+            //If I hit right, move right
+            vel.x = Speed;
+            //If I hit right, mark that I'm not facing left
+            FacingLeft = false;
+            }
+            else if (Keyboard.current.aKey.isPressed)
+            { 
+            //If I hit left, move right
+            vel.x = -Speed;
+            //If I hit left, mark that I'm facing left
+            FacingLeft = true;
+            }
+            else
+            {  //If I hit neither, come to a stop
+            vel.x = 0;
+            }
+        }
+        else {
         if (Keyboard.current.rightArrowKey.isPressed)
         { 
             //If I hit right, move right
@@ -75,6 +99,7 @@ public class PlayerScript : MonoBehaviour
         else
         {  //If I hit neither, come to a stop
             vel.x = 0;
+        }
         }
 
         //If I hit Z and can jump, jump

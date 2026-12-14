@@ -7,6 +7,8 @@ public class RockHit : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log("Rock touched: " + other.gameObject.name);
+
         if (other.gameObject == basket)
         {
             scoreManager.LoseLife();
